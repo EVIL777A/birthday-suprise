@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#180b2b">
+  <title>A Magical Birthday Surprise for Ammu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true">✦　♡　✧　✦　♡　✧　✦　♡　✧</div>
+
+  <main class="app">
+    <section id="login" class="screen active">
+      <div class="login-art"><img src="assets/anime-girl.png" alt="Anime birthday girl"></div>
+      <div class="panel login-panel">
+        <p class="eyebrow">A PRIVATE LITTLE SURPRISE</p>
+        <h1>Welcome! <span>♡</span></h1>
+        <label for="name">Enter your name</label>
+        <input id="name" autocomplete="off" placeholder="AMMU or EVIL">
+        <label for="password">Enter password</label>
+        <input id="password" type="password" placeholder="Password">
+        <button id="loginBtn" class="primary">Unlock the surprise ♥</button>
+        <p id="loginError" class="error" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="home" class="screen">
+      <div class="hero-art"><img src="assets/anime-girl.png" alt="Anime girl holding a birthday wish"></div>
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+      <h1 class="birthday-title">HAPPY BIRTHDAY<br><span>AMMU</span></h1>
+      <p class="subline">A little magic, a lot of love, and a surprise made just for you.</p>
+      <button id="startMagic" class="primary glow">Click for a Magical Surprise ✨</button>
+    </section>
+
+    <section id="cake" class="screen">
+      <p id="cakeMessage" class="instruction">Your birthday cake is arriving… 🎂</p>
+      <div id="cakeStage" class="cake-stage">
+        <div id="cakeGraphic" class="cake-graphic" role="img" aria-label="Pink birthday cake with candles">
+          <div class="candles" id="candles">
+            <button class="candle" aria-label="Blow out candle">🕯️</button><button class="candle" aria-label="Blow out candle">🕯️</button><button class="candle" aria-label="Blow out candle">🕯️</button><button class="candle" aria-label="Blow out candle">🕯️</button><button class="candle" aria-label="Blow out candle">🕯️</button>
+          </div>
+          <div class="icing"></div><div class="cake-body">🍓　🎂　🍓</div><div class="cake-plate"></div>
+        </div>
+      </div>
+      <button id="knifeBtn" class="primary hidden">🔪 Tap the knife!</button>
+      <p id="cakeHint" class="hint">Click each candle to blow it out!</p>
+      <button id="cakeNext" class="primary hidden">Open your birthday note 💌</button>
+    </section>
+
+    <section id="noteIntro" class="screen">
+      <div class="envelope">💌</div>
+      <h1>A note is waiting for you…</h1>
+      <button id="openNote" class="primary">Click the note ✨</button>
+    </section>
+
+    <section id="letter" class="screen">
+      <div class="letter-layout">
+        <img class="letter-anime" src="assets/anime-girl.png" alt="Anime girl sending birthday wishes">
+        <article class="letter-card">
+          <p class="eyebrow">A LITTLE NOTE FROM EVIL</p>
+          <h1>Dear Ammu, <span>♥</span></h1>
+          <p>Happy Birthday to you! 🎂</p>
+          <p>You make ordinary moments brighter and little memories special. I hope your day is filled with laughter, happiness, and all the things that make you smile.</p>
+          <p>Keep shining, keep chasing your dreams, and never forget how wonderful you are. May this new year bring you countless reasons to smile.</p>
+          <p class="signoff">Once again, happy birthday, Ammu! 💗<br>— Your EVIL</p>
+        </article>
+      </div>
+      <button id="toMemoryQuestion" class="primary">Continue ❤️</button>
+    </section>
+
+    <section id="memoryQuestion" class="screen">
+      <div class="question-art"><img src="assets/anime-girl.png" alt="Anime birthday girl"></div>
+      <p class="eyebrow">ONE MORE LITTLE THING…</p>
+      <h1>Do you want to see our old memories? 💞</h1>
+      <p id="noDialogue" class="dialogue">Come on… there's a special memory waiting!</p>
+      <div class="choices">
+        <button id="yesBtn" class="primary">YES 💖</button>
+        <button id="noBtn" class="secondary">NO 🙈</button>
+      </div>
+    </section>
+
+    <section id="memory" class="screen">
+      <p class="eyebrow">A MOMENT FROM OUR GAME DAYS</p>
+      <h1>Our Memories ❤️</h1>
+      <img class="memory-image" src="assets/our-memory.png" alt="Free Fire gaming memory screenshot">
+      <p class="memory-caption">One little screenshot, one big memory. Our gaming moments deserve a place in this birthday surprise. 🎮</p>
+      <button id="finish" class="primary">Next ✨</button>
+    </section>
+
+    <section id="final" class="screen final-screen">
+      <div class="final-crown">♕</div>
+      <p class="eyebrow">FROM EVIL, WITH LOTS OF LOVE</p>
+      <h1>ONCE AGAIN<br>HAPPY BIRTHDAY<br><span>UPPU HEMA SRI!</span></h1>
+      <p>May your smile stay bright, your dreams grow bigger, and your days be full of magic. 💖</p>
+      <div class="infinity">♡ ∞ ♡</div>
+      <button id="replay" class="secondary">Replay the magic ↻</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
